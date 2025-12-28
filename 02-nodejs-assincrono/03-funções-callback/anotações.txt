@@ -1,0 +1,3 @@
+callback são confusos, mas não é necessário usar elas, só saber por conhecimento.
+
+Se eu quiser fazer mais funções assíncronas vai virar em callback dentro de callback, fica feio.
