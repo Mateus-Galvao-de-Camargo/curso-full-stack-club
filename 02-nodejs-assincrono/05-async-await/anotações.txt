@@ -1,0 +1,11 @@
+Async e Await ainda continua usando Promise
+Muda como as consome, não usa mais .then e .catch
+mas cria-se uma função assíncrona
+
+dentro da função assíncrona pode-se chamar o await para as funções, então o código vai esperar ele dar resolve para começar a rodar as funções abaixo dela
+
+tem que usar try catch dentro da função assíncrona para tratar os erros
+
+dá pra reduzir bem a leitura de código usando esse async await.
+
+a própria função assíncrona é uma promise.
