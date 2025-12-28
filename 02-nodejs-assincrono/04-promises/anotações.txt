@@ -1,0 +1,29 @@
+promise é promessa e basicamente a função tá prometendo devolver:
+    resolve() se der certo
+    reject se der errado
+
+.then e .catch é tipo um try catch mesmo, para funções assíncronas e o .then pode ser encadeado um após o outro se você mandar o .then retornar uma outra função promise
+
+O .then funciona sobre o resolve() da Promise anterior então:
+
+const resultado = funcaoPromise(parâmetro)
+.then((resultado) => {
+    códigos <3
+    return segundaFuncaoPromiseQueDependeDaPrimeira()
+})
+.then(() => {
+  códigos  
+})
+.catch((errorMessage) => {
+    console.log(errorMessage)
+})
+
+então, se a função funcionar(der resolve()) ele vai pro .then, assim como se fosse um
+if(true){
+    try
+    {
+        códigos >:D
+    }
+}
+
+só que dá pra ficar encadeando os then
