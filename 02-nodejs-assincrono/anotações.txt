@@ -1,0 +1,10 @@
+O node vai rodar naturalmente e no padrão de maneira síncrona usando uma stack.
+A stack é a que o último que foi empilhado é o primeiro a sair, por exemplo, uma função while é chamada e dentro do while tem a função contador++, o processador vai por o while na stack enquanto ela está funcionando, e então processando o while ele vai ter que processar o contador++, então ele coloca o contador++ na stack, então ele termina de processar o contador++ e tira ele da stack, então ele vai verificar se já terminou de rodar o while, se sim ele tira o while da stack, e se não tem mais código pra rodar ele termina.
+
+Se o processador achar um código assíncrono ele joga o código pra uma fila diferente chamada Node APIs.
+
+A Node APIs vai mandar terminar de executar a função e o retorno vai ser uma função callback (pois ela é uma função que vai rodar em um momento variável) e vai enviar essa callback pro Callback Queue, que é outra lista.
+
+Quando o node rodar todo o código síncrono, ele vai até fechar a função main() e então o Event Loop vai ficar verificando se tem função no Callback Queue e vai mandar a função que estava armazenada na Callback Queue pra Stack.
+
+Por conta do código Assíncrono precisar esperar todo o código da Stack ser terminado pra então, se ele não for ser chamado ele sempre vai rodar depois de todo código Síncrono
