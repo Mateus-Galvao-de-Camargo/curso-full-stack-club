@@ -1,0 +1,5 @@
+O Promisse.all pega como parâmetro um array de funções promisses e faz elas executarem ao mesmo tempo, ele salva os returns/resolves num array que leva a respectiva mesma ordem em que as promisses foram declaradas no paramêtro do all
+Se uma promisse falhar todo o Promisse.all falha
+
+No Promisse.allSettled mesmo que uma falhe e ele vai funcionar, ele retorna uma lista para cada promise passada no parâmetro com dois atributos: um status (fulfilled ou rejected) e o value(ou reason se ele deu errado).
+Precisando de mais validação nos valores retornados.

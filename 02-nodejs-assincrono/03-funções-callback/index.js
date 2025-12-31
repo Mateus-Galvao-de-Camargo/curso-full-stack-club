@@ -2,7 +2,7 @@ const loginUser = (email, password, funcaoCallbackSeDerCerto, funcaoCallbackDoEr
 
     // Simula uma chamada assíncrona para um banco de dados
     setTimeout(() => {
-        const error = Math.random() < 0.5; // Simula erro aleatório
+        const error = true // Math.random() < 0.5; // Simula erro aleatório
 
         if (error) {
             funcaoCallbackDoErro(new Error('Usuário ou senha inválidos!'));
